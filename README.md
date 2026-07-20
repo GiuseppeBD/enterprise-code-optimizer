@@ -48,6 +48,25 @@ enterprise-code-optimizer/
 └── enterprise-code-optimizer.original-backup.md  # versione precedente, archiviata
 ```
 
+## Skill esterne opzionali
+
+Alcuni file in `references/` terminano con una sezione "Skill esterne opzionali": skill di terze parti più specialistiche del riferimento interno, da installare separatamente solo se un task lo richiede davvero. Non fanno parte di questo repo e non sono installate dagli script `install.sh`/`install.ps1`.
+
+| Dominio | Skill | Comando di installazione |
+|---|---|---|
+| Frontend (design estetico) | frontend-design | `npx skills add anthropics/skills@frontend-design` |
+| Frontend (UX strategy) | UI-UX-Pro-Max | `npx skills add nextlevelbuilder/ui-ux-pro-max-skill@ui-ux-pro-max` |
+| Frontend (audit UI) | web-design-guidelines | `npx skills add dreric-labs/agent-skills@web-design-guidelines` |
+| Backend (scaffold da frontend) | backend-design | `npx backend-design start` |
+| Backend (stack Convex) | convex-backend-skill | `/plugin install convex` |
+| Code review formale | code-review-skill | disponibile in `awesome-claude-code` |
+| Security audit strutturato | security-audit-skill | disponibile in `awesome-claude-code` |
+| Debugging avanzato | debug | incluso nella collezione `genskills` |
+| Generazione test suite | test-generator | incluso nella collezione `genskills` |
+| Performance profiling | perf-optimize | incluso nella collezione `genskills` |
+| Refactoring strutturale (AST) | refactor | incluso nella collezione `genskills` |
+| Migration zero-downtime | db-migrate | incluso nella collezione `genskills` |
+
 ## Aggiornare la skill
 
 Modifica i file, poi:

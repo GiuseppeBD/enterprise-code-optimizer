@@ -30,3 +30,9 @@ Ogni input che arriva da fuori il confine di fiducia del sistema (utente, client
 - Un utente non autorizzato può raggiungere questa funzionalità aggirando i controlli?
 - Un utente autorizzato ma su un'altra risorsa può accedere a dati non suoi?
 - C'è un solo punto in cui l'input entra nel sistema, ed è validato lì?
+
+## Skill esterne opzionali
+
+Queste regole coprono le modifiche di sicurezza "normali" durante l'IMPLEMENT. Per un audit formale e strutturato, valuta — solo se richiesto esplicitamente, non di default:
+
+- **security-audit-skill** (Cloudflare) — audit di sicurezza multi-fase con findings verificabili indipendentemente: OWASP Top 10, vulnerabilità nelle dipendenze, secret detection, analisi CSP. Attiva su "audit di sicurezza", "security review", "OWASP". Disponibile in `awesome-claude-code`.

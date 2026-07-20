@@ -30,3 +30,9 @@ Se hai corretto un bug, aggiungi (quando possibile) un test che lo avrebbe inter
 - I test nuovi verificano comportamento reale, non solo che il codice "non lanci eccezioni"?
 - I test esistenti continuano a passare senza essere stati alterati per convenienza?
 - Il livello di test scelto (unit/integration/e2e) è coerente con cosa si sta verificando?
+
+## Skill esterne opzionali
+
+Per scrittura massiva di test (non uno o due test mirati alla modifica corrente), valuta — solo se il task lo richiede davvero, non di default:
+
+- **test-generator** (collezione genskills) — genera test suite complete per Jest, Vitest, pytest e altri framework. Attiva su "scrivi test per", "genera test suite", "aumenta coverage" su un modulo con copertura bassa o assente.

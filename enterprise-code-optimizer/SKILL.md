@@ -74,6 +74,7 @@ Linee guida per la classificazione:
 - **Una richiesta minima può non attivarne nessuno** (es. "cambia il colore del bottone in blu" con la palette già definita nel progetto): procedi direttamente con MAP/PLAN/IMPLEMENT senza aprire riferimenti.
 - **Nel dubbio tra due domini vicini**, apri entrambi i file solo se entrambi cambiano concretamente la decisione da prendere — altrimenti scegli quello più specifico alla richiesta.
 - I file di riferimento contengono checklist e trappole specifiche di quel dominio che **non** sono ripetute qui: leggili prima di IMPLEMENT quando il dominio è coinvolto, non dopo.
+- 9 dei file di riferimento terminano con una sezione "Skill esterne opzionali": puntatori a skill esterne più specialistiche del riferimento interno (es. design estetico, scaffolding, audit strutturato, migration zero-downtime). Sono lette solo se, dopo aver letto il riferimento interno, il task richiede davvero più profondità di quella — non attivarle di default né "per sicurezza".
 
 ### 3. MAP — Mappatura del sistema
 

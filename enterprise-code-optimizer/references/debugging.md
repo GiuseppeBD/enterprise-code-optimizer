@@ -24,3 +24,9 @@ Non modificare codice a tentativi finché il sintomo sparisce: riproduci il prob
 - La causa è stata identificata con evidenza, o la fix è un tentativo che "sembra funzionare"?
 - Lo stesso bug esiste altrove nel codebase e va quantomeno segnalato?
 - La fix introduce una regressione sui casi che prima funzionavano correttamente?
+
+## Skill esterne opzionali
+
+Per debugging che richiede strumenti oltre il ragionamento su codice/log (git bisect, memory leak, flame graph, debugger nativi), valuta — solo se il task lo richiede davvero, non di default:
+
+- **debug** (collezione genskills) — debugging avanzato con git bisect, memory leak, flame graph, e strumenti framework-specifici (React DevTools, Node.js `--inspect`, Python `pdb`, Go `delve`). Attiva su bug complessi, errori runtime non riproducibili da codice statico, performance issue legate a memoria/concorrenza.

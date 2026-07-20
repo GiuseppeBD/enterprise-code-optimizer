@@ -27,3 +27,9 @@ Regole specifiche per modifiche a schema, migration, query e accesso ai dati. Il
 - La migration è stata testata sia in avanti che (se prevista) all'indietro?
 - Le query nuove/modificate hanno un indice adeguato o è giustificato non averlo?
 - Il cambiamento di schema è compatibile con il codice che non è stato toccato in questo task?
+
+## Skill esterne opzionali
+
+Per migration complesse su database di grandi dimensioni che richiedono zero-downtime, valuta — solo se il task lo richiede davvero, non di default:
+
+- **db-migrate** (collezione genskills) — migration zero-downtime con 29 template: pattern expand-contract, gh-ost, multi-database (PostgreSQL/MySQL/SQLite/MongoDB/Redis). Attiva su "migrazione zero-downtime", "cambia schema" su tabelle grandi in produzione dove il lock prolungato non è accettabile.

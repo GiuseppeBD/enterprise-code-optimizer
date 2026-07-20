@@ -30,3 +30,10 @@ Quando trovi un problema, classificalo prima di decidere se bloccare la consegna
 - Ho riletto la modifica cercando attivamente difetti, non conferme?
 - Ogni problema bloccante trovato è stato corretto, non solo annotato?
 - L'output finale comunica chiaramente eventuali problemi non bloccanti lasciati intenzionalmente?
+
+## Skill esterne opzionali
+
+Per revisioni formali di PR con processo strutturato multi-fase, valuta — solo se richiesto esplicitamente, non di default:
+
+- **code-review-skill** — processo a 4 fasi (Context Gathering → High-Level → Line-by-Line → Summary), con severity labeling (blocking, important, nit, suggestion, learning, praise) e supporto per 20+ linguaggi/framework (React, Vue, Rust, TypeScript, TanStack Query, Java, Python, Go, ecc). Attiva su richiesta esplicita di "code review" formale, o modifiche che toccano più moduli/contratti pubblici. Disponibile in `awesome-claude-code`.
+- Nota: `/code-review ultra` (integrato in Claude Code) copre già una review multi-agent cloud del branch/PR corrente — valuta prima quella se è disponibile nell'ambiente, prima di installare una skill esterna equivalente.

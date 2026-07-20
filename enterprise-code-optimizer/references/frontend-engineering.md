@@ -31,3 +31,11 @@ Regole specifiche per modifiche a UI, componenti, stato applicativo e styling. I
 - Il nuovo stato/componente duplica qualcosa che già esiste?
 - La modifica resta accessibile da tastiera e screen reader?
 - Il comportamento su viewport piccoli (mobile) è stato considerato, se il progetto è responsive?
+
+## Skill esterne opzionali
+
+Queste regole coprono modifiche tecniche (stato, componenti, rendering, a11y). Per compiti che vanno oltre, valuta — solo se il task lo richiede davvero, non di default:
+
+- **frontend-design** (Anthropic) — design estetico di alto livello: landing page, layout, componenti visivi curati, evitando pattern generici (font Inter, gradienti viola). Attiva su "design", "landing page", "ridisegna", "estetica", "interfaccia". Non copre state/forms/API. Install: `npx skills add anthropics/skills@frontend-design`
+- **UI-UX-Pro-Max** — UX strategy e design system per prodotti reali: user flow, comportamento utente, componenti per stack specifici (React, Next.js, Vue, Svelte, SwiftUI, ecc). Attiva su "UX", "user flow", "design system", "product design". Install: `npx skills add nextlevelbuilder/ui-ux-pro-max-skill@ui-ux-pro-max`
+- **web-design-guidelines** (Vercel) — solo per **audit/review** di UI già esistente (100+ principi: spacing, tipografia, responsive, a11y). Non per creare da zero. Attiva su "review my UI", "check accessibility", "audit design". Install: `npx skills add dreric-labs/agent-skills@web-design-guidelines`

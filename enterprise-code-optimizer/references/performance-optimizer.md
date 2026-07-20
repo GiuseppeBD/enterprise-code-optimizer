@@ -29,3 +29,9 @@ Un'ottimizzazione spesso scambia leggibilità o memoria per velocità (o vicever
 - Il collo di bottiglia è stato identificato con un'evidenza (profiling, log, complessità algoritmica) o solo ipotizzato?
 - Il miglioramento è misurabile o solo teorico?
 - L'ottimizzazione introduce nuovo rischio (cache stale, race condition, codice più complesso) sproporzionato al guadagno?
+
+## Skill esterne opzionali
+
+Per audit di performance che richiedono strumenti di profiling dedicati oltre al ragionamento su pattern noti, valuta — solo se il task lo richiede davvero, non di default:
+
+- **perf-optimize** (collezione genskills) — performance full-stack con 17 template: memory profiling, concorrenza, rendering, query plan, Core Web Vitals, Lighthouse CI. Attiva su "performance audit", "ottimizza performance" quando serve profiling reale, non solo revisione di codice.

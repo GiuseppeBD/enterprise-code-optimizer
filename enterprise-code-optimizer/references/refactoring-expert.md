@@ -30,3 +30,9 @@ Quando sostituisci un algoritmo interno (es. hash, ordinamento, serializzazione)
 - Il comportamento osservabile è identico a prima, per tutti gli input rilevanti?
 - Ogni file toccato era necessario per l'obiettivo del refactoring, o è stato toccato "già che c'ero"?
 - Il codice risultante è più semplice da capire, o solo diverso?
+
+## Skill esterne opzionali
+
+Per refactoring strutturale su larga scala (trasformazioni AST, rename cross-file, restructure massivo), valuta — solo se il task lo richiede davvero, non di default:
+
+- **refactor** (collezione genskills) — refactoring intelligente: extract, inline, rename, restructure preservando il comportamento. Attiva su "refactor", "estrai funzione", "riorganizza" quando la portata supera una modifica mirata a un singolo file/modulo.

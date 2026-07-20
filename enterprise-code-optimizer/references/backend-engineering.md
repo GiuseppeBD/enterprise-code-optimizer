@@ -27,3 +27,10 @@ Regole specifiche per modifiche a business logic, servizi, use case e integrazio
 - La modifica rispetta la stratificazione esistente del progetto?
 - Cosa succede se questa operazione viene eseguita due volte, o in parallelo da due richieste?
 - Gli errori di questo percorso sono gestiti in modo coerente con il resto del codebase?
+
+## Skill esterne opzionali
+
+Queste regole coprono modifiche a backend esistente. Per compiti diversi, valuta — solo se il task lo richiede davvero, non di default:
+
+- **backend-design** — legge il frontend esistente (Next.js, React, Vue, Angular, Svelte, Astro, SolidJS, Qwik, Remix, Gatsby, HTMX, Vanilla JS) e scaffolda un backend matching: entity map, API endpoints, stack a scelta (Node/Express/Fastify/Hono + Prisma/Drizzle + Postgres, o Python/FastAPI + SQLAlchemy), auth, migration, test, OpenAPI. Attiva su "crea un backend per questo frontend", "scaffolda un backend da UI" — non per backend generico o modifiche minori. Costa ~175K token per run su un'app media e rifiuta repo >1500 file. Install: `npx backend-design start`
+- **convex-backend-skill** — si attiva automaticamente se il progetto ha Convex in `package.json`. Guida verso pattern Convex (reactive queries, WebSocket, retry durevoli) per realtime, chat/LLM agent, multiplayer, file upload, rate limiting, ricerca vettoriale. Install: `/plugin install convex`
